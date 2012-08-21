@@ -38,7 +38,7 @@ deploy.sh currently builds a distribution tmp/dist, and then rsyncs this over to
   you can understand Coco and CoffeeScript. (I refer to the [CoffeeScript docs][coffee-docs] for 
   the syntax, and I find the [comparison page][coco-vs-coffee] to be the best reference for Coco.)
   
-- Coco require compilation before it'll run in the browser (though node can run it directly -- `#!/usr/bin/env coco` will work as a shebang as well). I've written [request middleware][connect-compiler] that recompiles stale files on demand, and it is pretty cool.
+- Coco requires compilation before it'll run in the browser (though node can run it directly -- `#!/usr/bin/env coco` will work as a shebang as well). I've written [request middleware][connect-compiler] that recompiles stale files on demand, and it is pretty cool.
   
 
 
