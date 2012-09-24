@@ -1,0 +1,1 @@
+Limn uses an object oriented structure and as such one great place to start learning about the code base is its base classes: [Base Classes Explained](http://reportcard.wmflabs.org/docs/internals/backbone-base.html)
